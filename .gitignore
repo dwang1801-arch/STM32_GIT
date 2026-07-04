@@ -1,0 +1,27 @@
+# 编译输出
+*.exe
+*.out
+*.o
+*.obj
+*.hex
+*.bin
+*.elf
+*.axf
+*.map
+*.lst
+
+# Keil MDK 生成文件
+*.uvguix.*
+*.scvd
+JLinkLog.txt
+RTE/
+
+# STM32CubeIDE / SW4STM32
+.settings/
+Debug/
+Release/
+*.launch
+
+# 操作系统杂物
+Thumbs.db
+Desktop.ini
